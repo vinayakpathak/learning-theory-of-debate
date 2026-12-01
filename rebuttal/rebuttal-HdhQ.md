@@ -22,3 +22,6 @@ Interpreting this comment as pointing out the computational difficulties of impl
 
 > The verifiability of debate stems from the belief that human verification is easy when presented with two oppositional view points on the prediction. When the Responder is not adversarially attempting to disprove the Proposer, but actively colluding, and this is known to the human-verifier, it seems less likely that human-verification will remain easy.
 
+The way we encode "human verification is easy when presented with two oppositional view points on the prediction" is by assuming the existence of the verifier $v$ that is implementable by a human. Once we make this assumption we have already captured the belief you are referring to. 
+
+The question we are then posing is: what is the best learning strategy if we assume the existence of such a verifier. Why should the debater's learning strategy change the definition of $v$? Either a verifier $v$ (with the properties listed in the paper) exists or it doesn't. Once we assume its existence we can then figure out the most efficient way of extracting information out of it. Our results show that debate is *not* the most efficient way (at least information theoretically). 
