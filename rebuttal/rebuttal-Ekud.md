@@ -4,6 +4,12 @@ Thank you for the thoughtful comments.
 
 Yes, this was exactly the point of the paper!
 
+> The formal setup puts aside the computational gap between the debaters and the judge
+
+I wouldn't say we put aside the computational gap. We *are* saying that the human judge is constrained because all it can do is evaluate $v$ whereas the actual function is $h$. We then ask when is this $h$ learnable with this limited feedback. In fact, the way $v$ and $h$ are connected allows $h$ to be a PSPACE-complete function while $v$ is in P. Thus the computational gap is very much present. 
+
+However, for learnability we require not only computational tractability, but also _statistical_ tractability (i.e. good mistake bounds). In this paper we demonstrate that obtaining good mistake bounds poses challenges other than just computational tractability. Thus even if the debaters have infinite compute, several simple problems are unlearnable if the only feedback they have available is evaluations of $v$. We give debaters infinite compute, but constrain the human judge. Of course we are modeling a computational gap.
+
 > what they preserve about debate training and which conclusions we should expect to carry back to that setting
 
 The way we see it is that the debate literature (and scalable oversight literature more generally) makes two kinds of claims:
